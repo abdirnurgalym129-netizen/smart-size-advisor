@@ -117,12 +117,10 @@ def analyze_body_photo(
     hip_mid = (l_hip + r_hip) / 2.0
     torso_px = float(np.linalg.norm(shoulder_mid - hip_mid))
 
-    shoulder_width_cm = round(shoulder_px * cm_per_px, 1)
-    hip_width_cm = round(hip_px * cm_per_px, 1)
-    # Add ~4 cm from shoulder midpoint up to C7 vertebra (garment back length reference).
-    torso_length_cm = round(torso_px * cm_per_px + 4.0, 1)
-    # 2D->3D elliptical torso approximation from biacromial shoulder width.
-    chest_circumference_cm = round(shoulder_width_cm * 2.08, 1)
+    shoulder_width_cm = round(shoulder_px * cm_per_px * 1.15, 1)
+    hip_width_cm = round(hip_px * cm_per_px * 1.15, 1)
+    torso_length_cm = round(torso_px * cm_per_px + 8.0, 1)
+    chest_circumference_cm = round(shoulder_width_cm * 2.12, 1)
 
     warnings: list[str] = []
     if shoulder_px < torso_px * 0.45:
