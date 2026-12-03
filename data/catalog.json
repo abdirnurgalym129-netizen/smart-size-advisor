@@ -1,0 +1,673 @@
+{
+  "standard_sizes": {
+    "description": "Базовые усредненные замеры (в см) для стандартного масс-маркета (Zara / GJ regular)",
+    "sizes": {
+      "S": { "shoulder_width_cm": 42.0, "chest_cm": 94.0, "back_length_cm": 66.0 },
+      "M": { "shoulder_width_cm": 44.5, "chest_cm": 100.0, "back_length_cm": 69.0 },
+      "L": { "shoulder_width_cm": 47.0, "chest_cm": 106.0, "back_length_cm": 72.0 },
+      "XL": { "shoulder_width_cm": 49.5, "chest_cm": 112.0, "back_length_cm": 75.0 }
+    }
+  },
+  "items": [
+    {
+      "id": "zara-ox-01",
+      "brand": "Zara",
+      "category": "shirt",
+      "fit": "slim",
+      "price_kzt": 19990,
+      "name": {
+        "ru": "Приталенная оксфордская рубашка",
+        "kz": "Денеге қонымды оксфорд жейдесі"
+      },
+      "note": {
+        "ru": "Маломерит в плечах и груди — узкий европейский крой.",
+        "kz": "Иығы мен кеуде тұсы сәл тарлау — еуропалық пішім."
+      },
+      "image_url": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 40.0, "chest_cm": 90.0,  "back_length_cm": 65.0 },
+        "M":  { "shoulder_width_cm": 41.5, "chest_cm": 95.0,  "back_length_cm": 68.0 },
+        "L":  { "shoulder_width_cm": 44.0, "chest_cm": 101.0, "back_length_cm": 71.0 },
+        "XL": { "shoulder_width_cm": 46.5, "chest_cm": 107.0, "back_length_cm": 74.0 }
+      }
+    },
+    {
+      "id": "gj-hoodie-02",
+      "brand": "Gloria Jeans (GJ)",
+      "category": "hoodie",
+      "fit": "oversize",
+      "price_kzt": 14990,
+      "name": {
+        "ru": "Худи базовое с начёсом",
+        "kz": "Базалық жылы худи"
+      },
+      "note": {
+        "ru": "Свободный оверсайз крой со спущенной линией плеча.",
+        "kz": "Иығы түсіңкі еркін оверсайз пішім."
+      },
+      "image_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 47.0, "chest_cm": 108.0, "back_length_cm": 68.0 },
+        "M":  { "shoulder_width_cm": 49.5, "chest_cm": 114.0, "back_length_cm": 71.0 },
+        "L":  { "shoulder_width_cm": 52.0, "chest_cm": 120.0, "back_length_cm": 74.0 },
+        "XL": { "shoulder_width_cm": 54.5, "chest_cm": 126.0, "back_length_cm": 76.0 }
+      }
+    },
+    {
+      "id": "qr-tee-03",
+      "brand": "Qazaq Republic",
+      "category": "tshirt",
+      "fit": "oversize",
+      "price_kzt": 12900,
+      "name": {
+        "ru": "Футболка Qazaq Republic Classic",
+        "kz": "Qazaq Republic Classic футболкасы"
+      },
+      "note": {
+        "ru": "Плотный хлопок, свободная посадка (большемерит на полразмера).",
+        "kz": "Тығыз мақта, еркін отырады (жарты өлшемге үлкендеу)."
+      },
+      "image_url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 45.0, "chest_cm": 104.0, "back_length_cm": 69.0 },
+        "M":  { "shoulder_width_cm": 47.5, "chest_cm": 110.0, "back_length_cm": 72.0 },
+        "L":  { "shoulder_width_cm": 50.0, "chest_cm": 116.0, "back_length_cm": 75.0 },
+        "XL": { "shoulder_width_cm": 52.5, "chest_cm": 122.0, "back_length_cm": 77.0 }
+      }
+    },
+    {
+      "id": "zara-blazer-04",
+      "brand": "Zara",
+      "category": "jacket",
+      "fit": "slim",
+      "price_kzt": 39990,
+      "name": {
+        "ru": "Структурированный блейзер",
+        "kz": "Құрылымды блейзер-пиджак"
+      },
+      "note": {
+        "ru": "Жёсткое плечо, маломерит в груди — при сомнении берите на размер больше.",
+        "kz": "Иығы қатты, кеуде тұсы тарлау — күмәндансаңыз бір өлшем үлкен алыңыз."
+      },
+      "image_url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 40.5, "chest_cm": 91.0,  "back_length_cm": 70.0 },
+        "M":  { "shoulder_width_cm": 42.0, "chest_cm": 96.0,  "back_length_cm": 72.0 },
+        "L":  { "shoulder_width_cm": 44.5, "chest_cm": 102.0, "back_length_cm": 74.0 },
+        "XL": { "shoulder_width_cm": 47.0, "chest_cm": 108.0, "back_length_cm": 76.0 }
+      }
+    },
+    {
+      "id": "gj-tee-05",
+      "brand": "Gloria Jeans (GJ)",
+      "category": "tshirt",
+      "fit": "regular",
+      "price_kzt": 5990,
+      "name": {
+        "ru": "Базовая футболка Straight Fit",
+        "kz": "Базалық Straight Fit футболкасы"
+      },
+      "note": {
+        "ru": "Стандартная размерная сетка, прямая посадка.",
+        "kz": "Стандартты өлшем торы, тік пішім."
+      },
+      "image_url": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 42.0, "chest_cm": 94.0,  "back_length_cm": 66.0 },
+        "M":  { "shoulder_width_cm": 44.5, "chest_cm": 100.0, "back_length_cm": 69.0 },
+        "L":  { "shoulder_width_cm": 47.0, "chest_cm": 106.0, "back_length_cm": 72.0 },
+        "XL": { "shoulder_width_cm": 49.5, "chest_cm": 112.0, "back_length_cm": 75.0 }
+      }
+    },
+    {
+      "id": "lcw-knit-06",
+      "brand": "LC Waikiki",
+      "category": "sweater",
+      "fit": "regular",
+      "price_kzt": 11990,
+      "name": {
+        "ru": "Вязаный джемпер круглый вырез",
+        "kz": "Дөңгелек ойынды тоқылған жемпір"
+      },
+      "note": {
+        "ru": "Мягкий трикотаж, слегка укороченная длина по спинке.",
+        "kz": "Жұмсақ трикотаж, арқа ұзындығы сәл қысқалау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 41.5, "chest_cm": 95.0,  "back_length_cm": 63.0 },
+        "M":  { "shoulder_width_cm": 44.0, "chest_cm": 100.0, "back_length_cm": 66.0 },
+        "L":  { "shoulder_width_cm": 46.5, "chest_cm": 106.0, "back_length_cm": 69.0 },
+        "XL": { "shoulder_width_cm": 49.0, "chest_cm": 112.0, "back_length_cm": 71.0 }
+      }
+    },
+    {
+      "id": "zara-hoodie-07",
+      "brand": "Zara",
+      "category": "hoodie",
+      "fit": "oversize",
+      "price_kzt": 24990,
+      "name": {
+        "ru": "Тяжёлое худи Boxy Fit",
+        "kz": "Қалың Boxy Fit худиі"
+      },
+      "note": {
+        "ru": "Широкие плечи и укороченный низ — бокси-силуэт.",
+        "kz": "Иығы кең, етегі сәл қысқа бокси-пішім."
+      },
+      "image_url": "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 48.0, "chest_cm": 112.0, "back_length_cm": 64.0 },
+        "M":  { "shoulder_width_cm": 50.5, "chest_cm": 118.0, "back_length_cm": 66.5 },
+        "L":  { "shoulder_width_cm": 53.0, "chest_cm": 124.0, "back_length_cm": 69.0 },
+        "XL": { "shoulder_width_cm": 55.5, "chest_cm": 130.0, "back_length_cm": 71.5 }
+      }
+    },
+    {
+      "id": "gj-jacket-08",
+      "brand": "Gloria Jeans (GJ)",
+      "category": "jacket",
+      "fit": "regular",
+      "price_kzt": 22990,
+      "name": {
+        "ru": "Джинсовая куртка Classic Denim",
+        "kz": "Classic Denim джинс күртешесі"
+      },
+      "note": {
+        "ru": "Плотный деним не тянется, идёт чётко в размер.",
+        "kz": "Қалың деним созылмайды, өлшемі дәл келеді."
+      },
+      "image_url": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 43.0, "chest_cm": 98.0,  "back_length_cm": 63.0 },
+        "M":  { "shoulder_width_cm": 45.0, "chest_cm": 103.0, "back_length_cm": 65.5 },
+        "L":  { "shoulder_width_cm": 47.5, "chest_cm": 109.0, "back_length_cm": 68.0 },
+        "XL": { "shoulder_width_cm": 50.0, "chest_cm": 115.0, "back_length_cm": 70.5 }
+      }
+    },
+    {
+      "id": "nomad-sweat-09",
+      "brand": "Nomad Wear",
+      "category": "sweatshirt",
+      "fit": "regular",
+      "price_kzt": 16500,
+      "name": {
+        "ru": "Свитшот Alatau Minimal",
+        "kz": "Alatau Minimal свитшоты"
+      },
+      "note": {
+        "ru": "Локальный бренд, чуть узковат в плечах (-1.5 см от стандарта).",
+        "kz": "Жергілікті бренд, иығы стандарттан 1.5 см тарлау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1614975059251-992f11792b9f?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 40.5, "chest_cm": 93.0,  "back_length_cm": 66.0 },
+        "M":  { "shoulder_width_cm": 43.0, "chest_cm": 99.0,  "back_length_cm": 69.0 },
+        "L":  { "shoulder_width_cm": 45.5, "chest_cm": 105.0, "back_length_cm": 72.0 },
+        "XL": { "shoulder_width_cm": 48.0, "chest_cm": 111.0, "back_length_cm": 75.0 }
+      }
+    },
+    {
+      "id": "zara-polo-10",
+      "brand": "Zara",
+      "category": "tshirt",
+      "fit": "slim",
+      "price_kzt": 15990,
+      "name": {
+        "ru": "Поло пике Slim",
+        "kz": "Slim пике поло жейдесі"
+      },
+      "note": {
+        "ru": "Облегающий силуэт, маломерит на 1 размер.",
+        "kz": "Денеге жабысып тұрады, 1 өлшемге кішілеу."
+      },
+      "image_url": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 39.5, "chest_cm": 89.0,  "back_length_cm": 64.0 },
+        "M":  { "shoulder_width_cm": 41.5, "chest_cm": 94.0,  "back_length_cm": 67.0 },
+        "L":  { "shoulder_width_cm": 43.5, "chest_cm": 100.0, "back_length_cm": 70.0 },
+        "XL": { "shoulder_width_cm": 46.0, "chest_cm": 106.0, "back_length_cm": 73.0 }
+      }
+    },
+    {
+      "id": "lcw-shirt-11",
+      "brand": "LC Waikiki",
+      "category": "shirt",
+      "fit": "regular",
+      "price_kzt": 10990,
+      "name": {
+        "ru": "Льняная рубашка Casual",
+        "kz": "Casual зығыр жейдесі"
+      },
+      "note": {
+        "ru": "Дышащая ткань, классическая свободная посадка.",
+        "kz": "Ауа өткізетін мата, классикалық еркін пішім."
+      },
+      "image_url": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 42.5, "chest_cm": 96.0,  "back_length_cm": 68.0 },
+        "M":  { "shoulder_width_cm": 45.0, "chest_cm": 102.0, "back_length_cm": 71.0 },
+        "L":  { "shoulder_width_cm": 47.5, "chest_cm": 108.0, "back_length_cm": 74.0 },
+        "XL": { "shoulder_width_cm": 50.0, "chest_cm": 114.0, "back_length_cm": 76.0 }
+      }
+    },
+    {
+      "id": "qr-bomber-12",
+      "brand": "Qazaq Republic",
+      "category": "jacket",
+      "fit": "oversize",
+      "price_kzt": 34900,
+      "name": {
+        "ru": "Бомбер Steppe Wind",
+        "kz": "Steppe Wind бомбері"
+      },
+      "note": {
+        "ru": "Объёмный бомбер, рассчитан на носку поверх худи.",
+        "kz": "Көлемді бомбер, ішінен худи киюге ыңғайлы."
+      },
+      "image_url": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 47.5, "chest_cm": 112.0, "back_length_cm": 65.0 },
+        "M":  { "shoulder_width_cm": 50.0, "chest_cm": 118.0, "back_length_cm": 68.0 },
+        "L":  { "shoulder_width_cm": 52.5, "chest_cm": 124.0, "back_length_cm": 71.0 },
+        "XL": { "shoulder_width_cm": 55.0, "chest_cm": 130.0, "back_length_cm": 73.0 }
+      }
+    },
+    {
+      "id": "gj-longsleeve-13",
+      "brand": "Gloria Jeans (GJ)",
+      "category": "tshirt",
+      "fit": "slim",
+      "price_kzt": 6990,
+      "name": {
+        "ru": "Лонгслив в рубчик",
+        "kz": "Қабырғалы тоқылған лонгслив"
+      },
+      "note": {
+        "ru": "Облегающий крой, но эластичная ткань хорошо тянется.",
+        "kz": "Денеге қонымды, бірақ матасы жақсы созылады."
+      },
+      "image_url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 39.5, "chest_cm": 88.0,  "back_length_cm": 64.0 },
+        "M":  { "shoulder_width_cm": 42.0, "chest_cm": 94.0,  "back_length_cm": 67.0 },
+        "L":  { "shoulder_width_cm": 44.5, "chest_cm": 100.0, "back_length_cm": 70.0 },
+        "XL": { "shoulder_width_cm": 47.0, "chest_cm": 106.0, "back_length_cm": 73.0 }
+      }
+    },
+    {
+      "id": "zara-knit-14",
+      "brand": "Zara",
+      "category": "sweater",
+      "fit": "oversize",
+      "price_kzt": 21990,
+      "name": {
+        "ru": "Свитер крупной вязки Relaxed",
+        "kz": "Ірі тоқылған Relaxed жемпір"
+      },
+      "note": {
+        "ru": "Свободная посадка в груди, удлинённый рукав.",
+        "kz": "Кеуде тұсы кең, жеңі сәл ұзындау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 46.5, "chest_cm": 108.0, "back_length_cm": 67.0 },
+        "M":  { "shoulder_width_cm": 49.0, "chest_cm": 114.0, "back_length_cm": 70.0 },
+        "L":  { "shoulder_width_cm": 51.5, "chest_cm": 120.0, "back_length_cm": 73.0 },
+        "XL": { "shoulder_width_cm": 54.0, "chest_cm": 126.0, "back_length_cm": 75.0 }
+      }
+    },
+    {
+      "id": "nomad-coat-15",
+      "brand": "Nomad Wear",
+      "category": "jacket",
+      "fit": "regular",
+      "price_kzt": 48900,
+      "name": {
+        "ru": "Демисезонное полупальто Astana",
+        "kz": "Astana маусымаралық жартылай пальтосы"
+      },
+      "note": {
+        "ru": "Маломерит в плечах на 2 см — учитывайте, если носите поверх пиджака.",
+        "kz": "Иығы 2 см тарлау — пиджак үстінен кисеңіз ескеріңіз."
+      },
+      "image_url": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 40.0, "chest_cm": 94.0,  "back_length_cm": 82.0 },
+        "M":  { "shoulder_width_cm": 42.5, "chest_cm": 100.0, "back_length_cm": 85.0 },
+        "L":  { "shoulder_width_cm": 45.0, "chest_cm": 106.0, "back_length_cm": 88.0 },
+        "XL": { "shoulder_width_cm": 47.5, "chest_cm": 112.0, "back_length_cm": 90.0 }
+      }
+    },
+    {
+      "id": "lcw-hoodie-16",
+      "brand": "LC Waikiki",
+      "category": "hoodie",
+      "fit": "regular",
+      "price_kzt": 13490,
+      "name": {
+        "ru": "Толстовка на молнии Everyday",
+        "kz": "Everyday сыдырмалы толстовкасы"
+      },
+      "note": {
+        "ru": "Идёт точно по стандартной сетке, комфортная посадка.",
+        "kz": "Стандартты өлшемге дәл келеді, киюге ыңғайлы."
+      },
+      "image_url": "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 42.5, "chest_cm": 96.0,  "back_length_cm": 66.0 },
+        "M":  { "shoulder_width_cm": 45.0, "chest_cm": 102.0, "back_length_cm": 69.0 },
+        "L":  { "shoulder_width_cm": 47.5, "chest_cm": 108.0, "back_length_cm": 72.0 },
+        "XL": { "shoulder_width_cm": 50.0, "chest_cm": 114.0, "back_length_cm": 75.0 }
+      }
+    },
+    {
+      "id": "hm-tee-17",
+      "brand": "H&M",
+      "category": "tshirt",
+      "fit": "oversize",
+      "price_kzt": 6990,
+      "name": {
+        "ru": "Футболка Relaxed Fit Heavyweight",
+        "kz": "Relaxed Fit Heavyweight футболкасы"
+      },
+      "note": {
+        "ru": "Большемерит на размер за счёт широкого кроя и спущенного плеча.",
+        "kz": "Кең пішім мен түсіңкі иық есебінен бір өлшемге үлкендеу."
+      },
+      "image_url": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 46.0, "chest_cm": 106.0, "back_length_cm": 68.0 },
+        "M":  { "shoulder_width_cm": 48.5, "chest_cm": 112.0, "back_length_cm": 71.0 },
+        "L":  { "shoulder_width_cm": 51.0, "chest_cm": 118.0, "back_length_cm": 74.0 },
+        "XL": { "shoulder_width_cm": 53.5, "chest_cm": 124.0, "back_length_cm": 76.0 }
+      }
+    },
+    {
+      "id": "hm-shirt-18",
+      "brand": "H&M",
+      "category": "shirt",
+      "fit": "slim",
+      "price_kzt": 12990,
+      "name": {
+        "ru": "Рубашка из поплина Easy-Iron Slim",
+        "kz": "Easy-Iron Slim поплин жейдесі"
+      },
+      "note": {
+        "ru": "Зауженный силуэт, маломерит в груди и талии.",
+        "kz": "Денеге қонымды пішім, кеуде тұсы сәл тарлау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 40.5, "chest_cm": 91.0,  "back_length_cm": 67.0 },
+        "M":  { "shoulder_width_cm": 42.5, "chest_cm": 96.0,  "back_length_cm": 70.0 },
+        "L":  { "shoulder_width_cm": 45.0, "chest_cm": 102.0, "back_length_cm": 73.0 },
+        "XL": { "shoulder_width_cm": 47.5, "chest_cm": 108.0, "back_length_cm": 75.0 }
+      }
+    },
+    {
+      "id": "hm-hoodie-19",
+      "brand": "H&M",
+      "category": "hoodie",
+      "fit": "regular",
+      "price_kzt": 15990,
+      "name": {
+        "ru": "Худи на флисе Regular Fit",
+        "kz": "Regular Fit флис худиі"
+      },
+      "note": {
+        "ru": "Классическая европейская сетка, чуть удлинённая спинка.",
+        "kz": "Классикалық еуропалық өлшем торы, арқасы сәл ұзындау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1620799139834-6b8f844fbe61?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 42.5, "chest_cm": 96.0,  "back_length_cm": 68.0 },
+        "M":  { "shoulder_width_cm": 45.0, "chest_cm": 102.0, "back_length_cm": 71.0 },
+        "L":  { "shoulder_width_cm": 47.5, "chest_cm": 108.0, "back_length_cm": 74.0 },
+        "XL": { "shoulder_width_cm": 50.0, "chest_cm": 114.0, "back_length_cm": 76.0 }
+      }
+    },
+    {
+      "id": "pb-tee-20",
+      "brand": "Pull&Bear",
+      "category": "tshirt",
+      "fit": "oversize",
+      "price_kzt": 8990,
+      "name": {
+        "ru": "Футболка Boxy Washed",
+        "kz": "Boxy Washed футболкасы"
+      },
+      "note": {
+        "ru": "Укороченный бокси-крой, широкие плечи.",
+        "kz": "Қысқалау бокси-пішім, иығы кең."
+      },
+      "image_url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 47.0, "chest_cm": 108.0, "back_length_cm": 64.0 },
+        "M":  { "shoulder_width_cm": 49.5, "chest_cm": 114.0, "back_length_cm": 67.0 },
+        "L":  { "shoulder_width_cm": 52.0, "chest_cm": 120.0, "back_length_cm": 70.0 },
+        "XL": { "shoulder_width_cm": 54.5, "chest_cm": 126.0, "back_length_cm": 72.0 }
+      }
+    },
+    {
+      "id": "pb-jacket-21",
+      "brand": "Pull&Bear",
+      "category": "jacket",
+      "fit": "oversize",
+      "price_kzt": 32990,
+      "name": {
+        "ru": "Бомбер Varsity College",
+        "kz": "Varsity College бомбері"
+      },
+      "note": {
+        "ru": "Свободный молодёжный крой, удобно носить поверх свитшота.",
+        "kz": "Еркін жастар пішімі, свитшот үстінен киюге ыңғайлы."
+      },
+      "image_url": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 46.5, "chest_cm": 110.0, "back_length_cm": 65.0 },
+        "M":  { "shoulder_width_cm": 49.0, "chest_cm": 116.0, "back_length_cm": 68.0 },
+        "L":  { "shoulder_width_cm": 51.5, "chest_cm": 122.0, "back_length_cm": 71.0 },
+        "XL": { "shoulder_width_cm": 54.0, "chest_cm": 128.0, "back_length_cm": 73.0 }
+      }
+    },
+    {
+      "id": "bershka-jacket-22",
+      "brand": "Bershka",
+      "category": "jacket",
+      "fit": "slim",
+      "price_kzt": 25990,
+      "name": {
+        "ru": "Куртка косуха экокожа",
+        "kz": "Экобылғары косуха күртешесі"
+      },
+      "note": {
+        "ru": "Маломерит на 1 размер в плечах и рукавах — берите больше.",
+        "kz": "Иығы мен жеңі 1 өлшемге кішілеу — үлкенірек алыңыз."
+      },
+      "image_url": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 39.5, "chest_cm": 90.0,  "back_length_cm": 59.0 },
+        "M":  { "shoulder_width_cm": 41.5, "chest_cm": 95.0,  "back_length_cm": 61.5 },
+        "L":  { "shoulder_width_cm": 44.0, "chest_cm": 101.0, "back_length_cm": 64.0 },
+        "XL": { "shoulder_width_cm": 46.5, "chest_cm": 107.0, "back_length_cm": 66.5 }
+      }
+    },
+    {
+      "id": "bershka-knit-23",
+      "brand": "Bershka",
+      "category": "sweater",
+      "fit": "slim",
+      "price_kzt": 14990,
+      "name": {
+        "ru": "Водолазка в мелкий рубчик",
+        "kz": "Ұсақ қабырғалы водолазка"
+      },
+      "note": {
+        "ru": "Плотная посадка по фигуре, узкие плечи.",
+        "kz": "Денеге тығыз отырады, иығы сәл тарлау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1574201635302-388dd92a4c3f?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 39.0, "chest_cm": 88.0,  "back_length_cm": 63.0 },
+        "M":  { "shoulder_width_cm": 41.5, "chest_cm": 94.0,  "back_length_cm": 66.0 },
+        "L":  { "shoulder_width_cm": 44.0, "chest_cm": 100.0, "back_length_cm": 69.0 },
+        "XL": { "shoulder_width_cm": 46.5, "chest_cm": 106.0, "back_length_cm": 71.0 }
+      }
+    },
+    {
+      "id": "uniqlo-tee-24",
+      "brand": "Uniqlo",
+      "category": "tshirt",
+      "fit": "regular",
+      "price_kzt": 7990,
+      "name": {
+        "ru": "Футболка Uniqlo U Crew Neck",
+        "kz": "Uniqlo U Crew Neck футболкасы"
+      },
+      "note": {
+        "ru": "Плотный хлопок, чуть укороченная длина по азиатским лекалам.",
+        "kz": "Тығыз мақта, азиялық пішім бойынша сәл қысқалау."
+      },
+      "image_url": "https://images.unsplash.com/photo-1527719327859-c6ce80353573?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 42.0, "chest_cm": 95.0,  "back_length_cm": 64.0 },
+        "M":  { "shoulder_width_cm": 44.5, "chest_cm": 101.0, "back_length_cm": 67.0 },
+        "L":  { "shoulder_width_cm": 47.0, "chest_cm": 107.0, "back_length_cm": 70.0 },
+        "XL": { "shoulder_width_cm": 49.5, "chest_cm": 113.0, "back_length_cm": 72.5 }
+      }
+    },
+    {
+      "id": "uniqlo-knit-25",
+      "brand": "Uniqlo",
+      "category": "sweater",
+      "fit": "regular",
+      "price_kzt": 19990,
+      "name": {
+        "ru": "Джемпер Extra Fine Merino",
+        "kz": "Extra Fine Merino жемпірі"
+      },
+      "note": {
+        "ru": "100% шерсть мериноса, аккуратная стандартная посадка.",
+        "kz": "100% меринос жүні, ұқыпты стандартты отырыс."
+      },
+      "image_url": "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 41.5, "chest_cm": 94.0,  "back_length_cm": 65.0 },
+        "M":  { "shoulder_width_cm": 44.0, "chest_cm": 100.0, "back_length_cm": 68.0 },
+        "L":  { "shoulder_width_cm": 46.5, "chest_cm": 106.0, "back_length_cm": 71.0 },
+        "XL": { "shoulder_width_cm": 49.0, "chest_cm": 112.0, "back_length_cm": 73.5 }
+      }
+    },
+    {
+      "id": "uniqlo-shirt-26",
+      "brand": "Uniqlo",
+      "category": "shirt",
+      "fit": "oversize",
+      "price_kzt": 16990,
+      "name": {
+        "ru": "Фланелевая рубашка в клетку",
+        "kz": "Тор көзді фланель жейдесі"
+      },
+      "note": {
+        "ru": "Мягкая фланель, свободный крой — можно носить как верхний слой.",
+        "kz": "Жұмсақ фланель, еркін пішім — үстіңгі қабат ретінде киюге болады."
+      },
+      "image_url": "https://images.unsplash.com/photo-1589310243389-96a5483213a8?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 45.0, "chest_cm": 104.0, "back_length_cm": 70.0 },
+        "M":  { "shoulder_width_cm": 47.5, "chest_cm": 110.0, "back_length_cm": 73.0 },
+        "L":  { "shoulder_width_cm": 50.0, "chest_cm": 116.0, "back_length_cm": 76.0 },
+        "XL": { "shoulder_width_cm": 52.5, "chest_cm": 122.0, "back_length_cm": 78.0 }
+      }
+    },
+    {
+      "id": "mango-coat-27",
+      "brand": "Mango",
+      "category": "jacket",
+      "fit": "regular",
+      "price_kzt": 54990,
+      "name": {
+        "ru": "Шерстяное пальто Tailored",
+        "kz": "Tailored жүн пальтосы"
+      },
+      "note": {
+        "ru": "Классический прямой крой, чуть маломерит в плечах (-1.5 см).",
+        "kz": "Классикалық тік пішім, иығы сәл тарлау (-1.5 см)."
+      },
+      "image_url": "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 40.5, "chest_cm": 94.0,  "back_length_cm": 88.0 },
+        "M":  { "shoulder_width_cm": 43.0, "chest_cm": 100.0, "back_length_cm": 91.0 },
+        "L":  { "shoulder_width_cm": 45.5, "chest_cm": 106.0, "back_length_cm": 94.0 },
+        "XL": { "shoulder_width_cm": 48.0, "chest_cm": 112.0, "back_length_cm": 96.0 }
+      }
+    },
+    {
+      "id": "mango-shirt-28",
+      "brand": "Mango",
+      "category": "shirt",
+      "fit": "regular",
+      "price_kzt": 18990,
+      "name": {
+        "ru": "Рубашка Relaxed Linen Blend",
+        "kz": "Relaxed Linen Blend жейдесі"
+      },
+      "note": {
+        "ru": "Смесь льна и хлопка, комфортная стандартная посадка.",
+        "kz": "Зығыр мен мақта қоспасы, ыңғайлы стандартты отырыс."
+      },
+      "image_url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 42.5, "chest_cm": 96.0,  "back_length_cm": 69.0 },
+        "M":  { "shoulder_width_cm": 45.0, "chest_cm": 102.0, "back_length_cm": 72.0 },
+        "L":  { "shoulder_width_cm": 47.5, "chest_cm": 108.0, "back_length_cm": 75.0 },
+        "XL": { "shoulder_width_cm": 50.0, "chest_cm": 114.0, "back_length_cm": 77.0 }
+      }
+    },
+    {
+      "id": "gj-sweat-29",
+      "brand": "Gloria Jeans (GJ)",
+      "category": "sweatshirt",
+      "fit": "oversize",
+      "price_kzt": 11990,
+      "name": {
+        "ru": "Свитшот GJ Street Minimal",
+        "kz": "GJ Street Minimal свитшоты"
+      },
+      "note": {
+        "ru": "Свободный крой с мягким начёсом, большемерит на полразмера.",
+        "kz": "Жұмсақ ішкі қабаты бар еркін пішім, жарты өлшемге үлкендеу."
+      },
+      "image_url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 45.5, "chest_cm": 104.0, "back_length_cm": 66.0 },
+        "M":  { "shoulder_width_cm": 48.0, "chest_cm": 110.0, "back_length_cm": 69.0 },
+        "L":  { "shoulder_width_cm": 50.5, "chest_cm": 116.0, "back_length_cm": 72.0 },
+        "XL": { "shoulder_width_cm": 53.0, "chest_cm": 122.0, "back_length_cm": 75.0 }
+      }
+    },
+    {
+      "id": "zara-trench-30",
+      "brand": "Zara",
+      "category": "jacket",
+      "fit": "oversize",
+      "price_kzt": 45990,
+      "name": {
+        "ru": "Тренч оверсайз Water Repellent",
+        "kz": "Water Repellent оверсайз тренчі"
+      },
+      "note": {
+        "ru": "Сильно большемерит в плечах и груди — для аккуратной посадки берите на размер меньше.",
+        "kz": "Иығы мен кеудесі айтарлықтай кең — жинақы отыруы үшін бір өлшем кіші алыңыз."
+      },
+      "image_url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600",
+      "measurements": {
+        "S":  { "shoulder_width_cm": 47.0, "chest_cm": 112.0, "back_length_cm": 102.0 },
+        "M":  { "shoulder_width_cm": 49.5, "chest_cm": 118.0, "back_length_cm": 105.0 },
+        "L":  { "shoulder_width_cm": 52.0, "chest_cm": 124.0, "back_length_cm": 108.0 },
+        "XL": { "shoulder_width_cm": 54.5, "chest_cm": 130.0, "back_length_cm": 110.0 }
+      }
+    }
+  ]
+}
