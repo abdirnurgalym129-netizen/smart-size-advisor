@@ -56,7 +56,7 @@ def analyze_body_photo(
     mp_pose = mp.solutions.pose
     with mp_pose.Pose(
         static_image_mode=True,
-        model_complexity=2,
+        model_complexity=1,
         enable_segmentation=False,
         min_detection_confidence=0.5,
     ) as pose:
