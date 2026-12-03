@@ -122,7 +122,7 @@ def analyze_body_photo(
     # Add ~4 cm from shoulder midpoint up to C7 vertebra (garment back length reference).
     torso_length_cm = round(torso_px * cm_per_px + 4.0, 1)
     # 2D->3D elliptical torso approximation from biacromial shoulder width.
-    chest_circumference_cm = round(shoulder_width_cm * 2.25, 1)
+    chest_circumference_cm = round(shoulder_width_cm * 2.08, 1)
 
     warnings: list[str] = []
     if shoulder_px < torso_px * 0.45:
